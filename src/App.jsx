@@ -117,10 +117,8 @@ const EncuestaBallotaje = () => {
     setEnviando(true);
 
     try {
-      const SUPABASE_URL = "https://vgnujejehkvnqwzgapji.supabase.co";
-      const SUPABASE_ANON_KEY =
-        "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZnbnVqZWplaGt2bnF3emdhcGppIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjAxMTUwNDksImV4cCI6MjA3NTY5MTA0OX0.Qj_qRCliC11lmtYePf2Puh9XcjmViQXbj0i2n2anfIs";
-
+      const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL;
+      const SUPABASE_ANON_KEY = import.meta.env.VITE_SUPABASE_ANON_KEY;
       const response = await fetch(
         `${SUPABASE_URL}/rest/v1/respuestas_balotaje`,
         {
